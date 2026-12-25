@@ -1,0 +1,11 @@
+{
+  "name": "lamp-generator",
+  "version": "1.6.0",
+  "private": true,
+  "type": "module",
+  "description": "Design lamps for 3D printing with an E27 socket in the bottom and export a watertight STL, in the browser.",
+  "scripts": {
+    "test": "node tests/test_mesh.mjs",
+    "serve": "python3 -m http.server 8000 --directory web"
+  }
+}
